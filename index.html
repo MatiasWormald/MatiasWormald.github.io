@@ -20,6 +20,7 @@
     .about{background:linear-gradient(160deg,#111d30,#0c1627);border-block:1px solid var(--line)}.about-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:86px;align-items:center}.about-panel{min-height:350px;border:1px solid #2b4255;border-radius:26px;background:linear-gradient(135deg,#172f3a,#151d35);padding:34px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}.about-panel:after{content:"<>";position:absolute;font-size:210px;font-weight:900;letter-spacing:-.13em;color:rgba(139,223,209,.08);right:-6px;top:60px;line-height:1}.about-panel h3{font-size:28px;line-height:1.2;max-width:300px;letter-spacing:-.05em;margin:8px 0;position:relative;z-index:1}.about-panel p{color:#a7bfd1;font-size:13px;margin:0;position:relative;z-index:1}.about-copy p{color:#adc0d5;line-height:1.9;font-size:15px}.skill-cloud{display:flex;gap:9px;flex-wrap:wrap;margin-top:23px}.skill-cloud span{font-size:12px;font-weight:700;color:#d7e5f5;border:1px solid #344960;background:#162338;border-radius:9px;padding:9px 13px}
     .process-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.process-item{border:1px solid var(--line);border-radius:18px;background:#121e30;padding:27px;min-height:205px}.process-icon{font-size:26px;color:var(--accent);font-weight:900}.process-item h3{font-size:18px;margin:22px 0 8px;letter-spacing:-.035em}.process-item p{color:var(--muted);margin:0;font-size:13px;line-height:1.8}
     .contact{padding:92px 0 100px}.contact-box{border:1px solid #315a60;border-radius:30px;background:radial-gradient(circle at 89% 23%,#204c54,transparent 40%),linear-gradient(110deg,#123240,#111e30);padding:65px 62px;display:grid;grid-template-columns:1.3fr .7fr;gap:45px;align-items:center}.contact-box h2{font-size:clamp(33px,4.2vw,53px);letter-spacing:-.06em;line-height:1.14;margin:10px 0 16px}.contact-box p{max-width:530px;color:#bed3dc;font-size:15px}.contact-links{display:flex;flex-direction:column;gap:10px;align-items:stretch}.contact-links a{background:rgba(12,35,46,.65);border:1px solid #48717a;border-radius:14px;padding:16px 17px;display:flex;align-items:center;gap:13px;transition:background .2s,border-color .2s,transform .2s;min-width:0}.contact-links a:hover,.contact-links a:focus-visible{background:#174551;border-color:var(--accent);transform:translateY(-2px)}.contact-link-icon{width:38px;height:38px;flex-shrink:0;display:grid;place-items:center;border-radius:11px;background:#264c55;color:var(--accent);font-weight:900;font-size:16px}.contact-link-text{display:flex;flex-direction:column;min-width:0;flex:1;line-height:1.4}.contact-link-label{font-size:11px;font-weight:800;color:#afd2d5;letter-spacing:.08em;text-transform:uppercase}.contact-link-value{font-size:13px;font-weight:750;color:#f2fbff;overflow-wrap:anywhere;margin-top:3px}.contact-link-arrow{font-size:19px;color:var(--accent);align-self:center}.contact-note{font-size:12px!important;margin:16px 0 0;color:#9fc0c7!important}
+    .contact-email{display:flex;flex-direction:column;gap:8px}.contact-email>a{width:100%}.copy-email{appearance:none;border:1px solid #48717a;color:var(--accent);background:#142b37;border-radius:10px;padding:10px 14px;font-size:13px;font-weight:800;cursor:pointer;align-self:stretch;transition:background .2s}.copy-email:hover,.copy-email:focus-visible{background:#21515d;border-color:var(--accent)}.copy-feedback{font-size:12px;color:#c9f5ed;min-height:0}.copy-feedback:empty{display:none}
     footer{border-top:1px solid var(--line);padding:29px 0;color:#93a9c0;font-size:12px}.foot-inner{display:flex;justify-content:space-between;gap:15px}.foot-inner a{color:#bfece4}
     @media (max-width:950px){.hero-grid{grid-template-columns:1fr}.hero{padding:75px 0}.hero-card{max-width:550px;width:100%;min-height:405px}.about-grid{gap:32px}.contact-box{grid-template-columns:1fr}.contact-links{max-width:490px}.stat:not(:first-child){padding-left:24px}}@media(max-width:700px){.wrap{width:min(100% - 34px,var(--max))}.header-inner{min-height:70px}.nav{gap:15px}.nav a{font-size:12px}.nav .hide-mobile{display:none}.hero{padding:64px 0 68px}.hero h1{font-size:clamp(48px,11vw,68px)}.hero .intro{font-size:16px}.hero-grid{gap:35px}.hero-card{min-height:360px;padding:22px}.orbit{height:257px}.orb.one{top:14px}.orb.two{top:25px}.orb.three{bottom:8px}.orb.four{bottom:16px}.strip-grid{grid-template-columns:1fr}.stat{padding:20px 0}.stat:not(:first-child){border-left:0;border-top:1px solid var(--line);padding-left:0}.section.section{padding:73px 0}.section-header{align-items:start}.project-grid,.about-grid,.process-grid{grid-template-columns:1fr}.about-panel{min-height:270px}.contact-box{padding:32px 24px}.contact{padding:70px 0}.foot-inner{flex-direction:column}.project-top{height:133px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
@@ -65,7 +66,11 @@
     </div></section>
     <section class="section"><div class="wrap"><span class="eyebrow">Cómo trabajo</span><h2>De principio a fin</h2><div class="process-grid"><div class="process-item"><div class="process-icon">01 /</div><h3>Entender el problema</h3><p>Revisar necesidades, alcance, usuarios y restricciones antes de decidir cómo construir.</p></div><div class="process-item"><div class="process-icon">02 /</div><h3>Organizar el desarrollo</h3><p>Dividir tareas, coordinar responsabilidades, documentar decisiones y mantener trazabilidad.</p></div><div class="process-item"><div class="process-icon">03 /</div><h3>Validar y entregar</h3><p>Revisar calidad, atender observaciones y preparar el producto para su continuidad.</p></div></div></div></section>
     <section class="contact" id="contacto"><div class="wrap"><div class="contact-box"><div><span class="eyebrow">Hablemos</span><h2>¿Tienes un desafío que podamos resolver con tecnología?</h2><p>Me interesa conversar sobre proyectos digitales, desarrollo de software, inteligencia artificial y oportunidades de colaboración. Puedes escribirme directamente o conocer más de mi trabajo en mis perfiles profesionales.</p><p class="contact-note">No necesitas completar un formulario: elige el canal que prefieras.</p></div><div id="contact-links" class="contact-links" aria-label="Datos de contacto">
-          <a href="mailto:matias.wormald.xd@gmail.com"><span class="contact-link-icon" aria-hidden="true">@</span><span class="contact-link-text"><span class="contact-link-label">Correo electrónico</span><span class="contact-link-value">matias.wormald.xd@gmail.com</span></span><span class="contact-link-arrow" aria-hidden="true">↗</span></a>
+          <div class="contact-email">
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=matias.wormald.xd%40gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Escribir correo a Matías con Gmail (se abre en otra pestaña)"><span class="contact-link-icon" aria-hidden="true">@</span><span class="contact-link-text"><span class="contact-link-label">Escribirme por Gmail</span><span class="contact-link-value">matias.wormald.xd@gmail.com</span></span><span class="contact-link-arrow" aria-hidden="true">↗</span></a>
+            <button type="button" class="copy-email" id="copy-email" aria-label="Copiar dirección de correo electrónico">Copiar correo</button>
+            <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
+          </div>
           <a href="https://github.com/MatiasWormald" target="_blank" rel="noopener noreferrer"><span class="contact-link-icon" aria-hidden="true">{ }</span><span class="contact-link-text"><span class="contact-link-label">GitHub</span><span class="contact-link-value">github.com/MatiasWormald</span></span><span class="contact-link-arrow" aria-hidden="true">↗</span></a>
           <a href="https://www.linkedin.com/in/matias-wormald-bab25a274/" target="_blank" rel="noopener noreferrer"><span class="contact-link-icon" aria-hidden="true">in</span><span class="contact-link-text"><span class="contact-link-label">LinkedIn</span><span class="contact-link-value">Matías Wormald · Perfil profesional</span></span><span class="contact-link-arrow" aria-hidden="true">↗</span></a>
         </div></div></div></section>
@@ -136,6 +141,31 @@
       document.getElementById('year').textContent = String(new Date().getFullYear());
       document.getElementById('total-stat').textContent = String(PROJECTS.length).padStart(2,'0');
     }
+    // Botón que permite copiar el correo incluso si no se tiene una aplicación de correo configurada.
+    document.getElementById('copy-email').addEventListener('click', async () => {
+      const address = 'matias.wormald.xd@gmail.com';
+      const feedback = document.getElementById('copy-feedback');
+      let copied = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        try { await navigator.clipboard.writeText(address); copied = true; } catch (_) {}
+      }
+      if (!copied) {
+        const input = document.createElement('textarea');
+        input.value = address;
+        input.setAttribute('readonly', '');
+        input.style.position = 'fixed'; input.style.opacity = '0';
+        document.body.appendChild(input);
+        input.select();
+        try { copied = document.execCommand('copy'); } catch (_) {}
+        document.body.removeChild(input);
+      }
+      if (copied) {
+        feedback.textContent = 'Correo copiado. Pégalo en la aplicación que prefieras.';
+        document.getElementById('copy-email').textContent = '¡Copiado!';
+      } else {
+        feedback.textContent = 'Selecciona y copia el correo mostrado arriba.';
+      }
+    });
     initProfile();renderProjects();
   </script>
 </body>
